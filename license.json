@@ -10,6 +10,16 @@
       "redeemedBy": null,
       "hwid": null,
       "expiresAt": null
+    },
+    "eee12d92659413f5f95d90ac3eeef846e5602466c7b28eba121d7a18fcfd91f1": {
+      "plan": "month",
+      "createdAt": "2026-12-27T20:17:43.379Z",
+      "createdByHash": "63f32c990b5336ac4c4efaf13041c4cb50cfae6ef9039ce7714d6dead09cc440",
+      "status": "unused",
+      "redeemedAt": null,
+      "redeemedBy": null,
+      "hwid": null,
+      "expiresAt": null
     }
   }
 }
