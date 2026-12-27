@@ -25,10 +25,10 @@
       "plan": "lifetime",
       "createdAt": "2026-12-27T20:23:55.812Z",
       "createdByHash": "63f32c990b5336ac4c4efaf13041c4cb50cfae6ef9039ce7714d6dead09cc440",
-      "status": "unused",
-      "redeemedAt": null,
-      "redeemedBy": null,
-      "hwid": null,
+      "status": "redeemed",
+      "redeemedAt": "2026-12-27T20:24:04.588Z",
+      "redeemedBy": "e0ba6ea3f322c79c4dcdf242505cffdef4bdb805f5fffec51fc54117232e12c0",
+      "hwid": "bd46ccc870ba6295e3a84e362feb03488fbd04545038a11855cb9e312cbf82fb",
       "expiresAt": null
     }
   }
