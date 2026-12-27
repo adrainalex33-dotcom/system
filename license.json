@@ -20,6 +20,16 @@
       "redeemedBy": null,
       "hwid": null,
       "expiresAt": null
+    },
+    "5ebfba9191063ff3d1e5d4a1e518c8ac25058c6234967d5ff73a9b784e27b347": {
+      "plan": "lifetime",
+      "createdAt": "2026-12-27T20:23:55.812Z",
+      "createdByHash": "63f32c990b5336ac4c4efaf13041c4cb50cfae6ef9039ce7714d6dead09cc440",
+      "status": "unused",
+      "redeemedAt": null,
+      "redeemedBy": null,
+      "hwid": null,
+      "expiresAt": null
     }
   }
 }
