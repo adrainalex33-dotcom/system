@@ -1,4 +1,14 @@
 {
   "version": 1,
-  "devices": {}
+  "devices": {
+    "e0ba6ea3f322c79c4dcdf242505cffdef4bdb805f5fffec51fc54117232e12c0": {
+      "hwid": "bd46ccc870ba6295e3a84e362feb03488fbd04545038a11855cb9e312cbf82fb",
+      "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEFzA2TmYhW9ykKFDgxqyRrLjFIthhXA+CBG5UFrNvG14t8ZOrHBcXQdgTDOdfsktInIM6bgarLj3emYPzt6s94A==",
+      "keyHash": "5ebfba9191063ff3d1e5d4a1e518c8ac25058c6234967d5ff73a9b784e27b347",
+      "plan": "lifetime",
+      "activatedAt": "2026-12-27T20:24:04.588Z",
+      "expiresAt": null,
+      "revoked": false
+    }
+  }
 }
