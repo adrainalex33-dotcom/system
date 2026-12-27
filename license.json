@@ -15,11 +15,11 @@
       "plan": "month",
       "createdAt": "2026-12-27T20:17:43.379Z",
       "createdByHash": "63f32c990b5336ac4c4efaf13041c4cb50cfae6ef9039ce7714d6dead09cc440",
-      "status": "unused",
-      "redeemedAt": null,
-      "redeemedBy": null,
-      "hwid": null,
-      "expiresAt": null
+      "status": "redeemed",
+      "redeemedAt": "2026-12-27T20:17:43.718Z",
+      "redeemedBy": "b8f2ed3e4e7959acfcd53e8bf46a1fe07b26fe5a6c8bc03dfdda6caa1eeee0a3",
+      "hwid": "f589ee430c4e8443519f2841beffa4787eb123e3b8dcb77c04a3560a9f8d86c1",
+      "expiresAt": "2027-01-27T20:17:43.718Z"
     }
   }
 }
